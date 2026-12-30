@@ -1,0 +1,53 @@
+{
+  "scope": "Later synthetic offline failure reproductions, not live performance.",
+  "quote_direction": {
+    "historical": [
+      {
+        "position_shares": -200,
+        "bid_usd": 99.91,
+        "ask_usd": 100.07
+      },
+      {
+        "position_shares": 0,
+        "bid_usd": 99.92,
+        "ask_usd": 100.08
+      },
+      {
+        "position_shares": 200,
+        "bid_usd": 99.93,
+        "ask_usd": 100.09
+      }
+    ],
+    "corrected": [
+      {
+        "position_shares": -200,
+        "bid_usd": 99.93,
+        "ask_usd": 100.09
+      },
+      {
+        "position_shares": 0,
+        "bid_usd": 99.92,
+        "ask_usd": 100.08
+      },
+      {
+        "position_shares": 200,
+        "bid_usd": 99.91,
+        "ask_usd": 100.07
+      }
+    ]
+  },
+  "rejected_amend": {
+    "historical": {
+      "confirmed_size_before": 100,
+      "requested_size": 200,
+      "size_after_reject": 200,
+      "price_after_reject_usd": 99.92
+    },
+    "corrected": {
+      "confirmed_size_before": 100,
+      "requested_size": 200,
+      "size_after_reject": 100,
+      "price_after_reject_usd": 99.92
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "remote_bot_git_blob": "a47e757ade006c3a32e9f63bed02f4c48634d021",
+  "redistribution": "User confirms QTE permits sharing code and recorded data",
+  "preserved_files": [
+    {
+      "path": "history/originals/mm_bot.py",
+      "sha256": "423a428b9a7571c9cc21e8de62ede70c129d1b60ded1bac24fe2da2e01db2420",
+      "origin": "qte-mm-live deploy/mm_bot.py"
+    },
+    {
+      "path": "history/originals/qte_client.py",
+      "sha256": "fe1342f138b6a66c26170c93bfa1b81136ae3a65366c00078685e215344fa618",
+      "origin": "user local QTE-MM source"
+    },
+    {
+      "path": "history/originals/recorder.py",
+      "sha256": "1e2748b55a8ede6779ddaf07c51d8a41af681b8c713dc21bffdbccdec54ea8a8",
+      "origin": "user local QTE-MM source"
+    },
+    {
+      "path": "history/originals/replay_markout.py",
+      "sha256": "97de00bfe2c4b88b03628d5b776ef58d5182bbcd3cb8f6acc76025bae60d6417",
+      "origin": "user local QTE-MM source"
+    },
+    {
+      "path": "history/originals/sim_final.py",
+      "sha256": "bd6f10573bb7be4c86a9109f1fe6c5ef4312c4777a71736c6fffa8185aa17abc",
+      "origin": "user local QTE-MM source"
+    }
+  ]
+}

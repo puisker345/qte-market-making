@@ -1,0 +1,3 @@
+* text=auto eol=lf
+history/originals/** -text
+data/sample/*.gz -text

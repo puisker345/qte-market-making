@@ -1,0 +1,47 @@
+{
+  "source_session": "2026-10-30",
+  "hour": "16",
+  "selection": "Fixed 16:00:00-16:05:00 UTC window; AAPL, SPY, TSLA, chosen before portfolio replay",
+  "start_ts": 1793376000.0,
+  "end_ts": 1793376300.0,
+  "initial_positions": "Flat, synthetic starting state; not reconstructed live positions",
+  "policy": "Original default config, except explicit offline DRY_RUN=False and NAMES=ALL; no per-name experiment overrides",
+  "metadata_scope": "Ticks from the first book depth for each name; round lots from historical replay convention; caps from later local learned cap snapshot, not an independently reconstructed historical account",
+  "instruments": {
+    "AAPL": {
+      "tick_size": 10000,
+      "round_lot": 40,
+      "cap_usd": 700698.45
+    },
+    "SPY": {
+      "tick_size": 10000,
+      "round_lot": 40,
+      "cap_usd": 633654.33
+    },
+    "TSLA": {
+      "tick_size": 20000,
+      "round_lot": 40,
+      "cap_usd": 792911.85
+    }
+  },
+  "source_files": [
+    {
+      "name": "books_16.csv.gz",
+      "sha256": "e6c364d0783d4f7872fd2a394ee41609662d26a43bb12c8d1c590b292397c390",
+      "sample_sha256": "7a813be7f1886015e13f8322b78796b0d2d4ad3a4358576e115049039e8ec58b"
+    },
+    {
+      "name": "trades_16.csv.gz",
+      "sha256": "4798ddaff14c70d3cff616c56e586428812d5893e23e50f2b56bba28bb3ffaa5",
+      "sample_sha256": "767f767dcfea2ec68bcd39888c5706f8d12c55beca110bac4ff86bb18e91b42e"
+    }
+  ],
+  "rows": {
+    "books": 1184,
+    "trades": 1504
+  },
+  "observed_start_ts": 1793376000.056,
+  "observed_end_ts": 1793376089.521,
+  "observed_span_seconds": 89.465,
+  "coverage_note": "The fixed five-minute selection contains about 90 seconds of observations for the selected instruments. Replay ends after the last observation plus a two-second response drain; it does not extrapolate across the remaining interval."
+}
